@@ -5,8 +5,8 @@ import { FiBell, FiChevronDown } from 'react-icons/fi'
 export default function Navbar() {
 return (
     <header className="flex justify-between items-center bg-white px-6 py-4 shadow-sm">
-        <p className="text-sm text-gray-500">Admin {" "} &gt; {" "}
-            <span className="text-gray-800 font-medium">
+        <p className="text-sm text-teal-500 font-medium">Admin {" "} &gt; {" "}
+            <span className="text-teal-700 font-bold">
                 Enrolment
             </span>
         </p>

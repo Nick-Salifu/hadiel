@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import Sidebar from '@/components/Sidebar'
 import Navbar from '@/components/Navbar'
+import Image from 'next/image'
 
 export default function EnrolmentPage() {
   const [formData, setFormData] = useState({
@@ -68,8 +69,14 @@ export default function EnrolmentPage() {
             <div
               onDrop={handleDrop}
               onDragOver={(e) => e.preventDefault()}
-              className="border-2 border-dashed rounded-lg p-12 text-center text-sm text-gray-500 mb-8 cursor-pointer w-[50%]"
+              className="border-2 border-dashed rounded-lg p-10 text-center text-sm text-gray-500 mb-8 flex flex-col items-center justify-center gap-2 cursor-pointer w-[50%]"
             >
+              <Image
+                src="/img_file.jpg"
+                alt="Upload file"
+                width={80}
+                height={80}
+              />
               {uploadedFile
                 ? uploadedFile.name
                 : 'Click to upload or Drag and drop'}
