@@ -69,7 +69,7 @@ export default function EnrolmentPage() {
             <div
               onDrop={handleDrop}
               onDragOver={(e) => e.preventDefault()}
-              className="border-2 border-dashed rounded-lg p-10 text-center text-sm text-gray-500 mb-8 flex flex-col items-center justify-center gap-2 cursor-pointerlg:w-[50%] w-full"
+              className="border-2 border-dashed rounded-lg p-10 text-center text-sm text-gray-500 mb-8 flex flex-col items-center justify-center gap-2 cursor-pointer lg:w-[50%] w-full"
             >
               <Image
                 src="/img_file.jpg"
